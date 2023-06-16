@@ -29,14 +29,14 @@ Compartments are identified as either the background cell-types if greater than 
 
 ## 5. Validate projection technique
 
+## 6. Pathogenic differential gene expression
+In each of the compartments previously identified, differentially expressed genes between the background healthy cells and the overlaid disease cells are computed
 
-## 6. Overlay surface markers from disease
+## 7. Pathway enrichment analysis
+KEGG pathways are tested in the differentially expressed genes using clusterProfiler
 
-## 7. Pathogenic differential gene expression
+## 8. Identify transcription factors from conserved peaks
+TFs from clusters that are conserved across samples are computed
 
-## 8. Pathway enrichment analysis
-
-## 9. Identify transcription factors from conserved peaks
-
-## 10. Link transcription factors to genes
-
+## 9. Link transcription factors to genes
+These TFs are linked to genes using a peak-to-gene linkage method such as the cca
