@@ -8,8 +8,18 @@ An approach towards identifying these regulatory programs is to to complement da
 # Proposed workflow
 
 ## 1. Establish healthy reference (hematopoiesis)
+### For healthy cells:
+1. Import RNA gene expression data and peaks from ATAC-seq data
+2. For peaks, we compute gene activity scores so they can be brought to similar scale as the gene expression data for downstream analysis
+3. Both expression and peaks data are normalized and brought into reduced dimensions using iterative latent semantic indexing (lsi) separately
+4. Clustering is performed and cell-types are identified using marker genes
+
+### For MPAL cells:
+1. Both RNA gene expression and peaks are similarly pre-processed as the healthy cells
+
 
 ## 2. Validate healthy hematopoiesis
+UMAP is created and healthy hematopoiesis is validated using protein abundance cluster of differentiation (CD) markers including CD3D, CD14, CD19 and CD8A.
 
 ## 3. Project disease over healthy
 
