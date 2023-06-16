@@ -22,10 +22,13 @@ An approach towards identifying these regulatory programs is to to complement da
 UMAP is created and healthy hematopoiesis is validated using protein abundance cluster of differentiation (CD) markers including CD3D, CD14, CD19 and CD8A.
 
 ## 3. Project disease over healthy
+To identify compartments in the disease cells that may be healthy like, the disease cells are lsi reduced and then projected over the healthy umap
 
 ## 4. Identify developmental compartments from disease
+Compartments are identified as either the background cell-types if greater than 70% of the cells belong to healthy samples in that cluster or as disease-like if the same percentage of the cells belong to disease samples. This identifies compartments that are either healthy-like belonging to a particular cell-type or as disease-like.
 
 ## 5. Validate projection technique
+
 
 ## 6. Overlay surface markers from disease
 
